@@ -1,7 +1,6 @@
 # Horno — Sistema de Gestión de Panadería
 
-Migración completa del proyecto original **Bakery Management System** (Python + Tkinter,
-escritorio) a una aplicación web moderna:
+Migración completa del proyecto original **Bakery Management System** a una aplicación web moderna:
 
 - **Backend:** FastAPI + SQLAlchemy + SQLite, autenticación JWT
 - **Frontend:** Vue 3 + TypeScript + Vite + Pinia, identidad visual propia "Horno"
@@ -79,17 +78,4 @@ Contraseña: horno2026
 También hay cuentas de encargado, cajero y panadero (ver `backend/seed.py`), todas con la
 misma contraseña `horno2026`.
 
-## Identidad visual "Horno"
 
-- **Paleta:** costra (`#2A1810`), masa (`#FBF3E7`), brasa/ember (`#BF4E30`), miel (`#E3A23C`)
-- **Tipografía:** Fraunces (display), Public Sans (cuerpo), IBM Plex Mono (tickets y cifras)
-- **Elemento distintivo:** el ticket de venta (`ReceiptTicket.vue`) con borde perforado estilo
-  impresora térmica, usado al cerrar cada pedido en el punto de venta
-
-## Siguientes pasos sugeridos
-
-- Agregar reportes exportables (PDF/Excel) de ventas por rango de fechas
-- Roles y permisos más finos (por ejemplo, que "cajero" no pueda editar precios)
-- Notificaciones de stock bajo por correo
-- Despliegue: backend en un servicio como Render/Railway, frontend en Vercel/Netlify,
-  usando PostgreSQL en vez de SQLite para producción
